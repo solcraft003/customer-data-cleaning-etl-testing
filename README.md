@@ -58,6 +58,16 @@ the following issues.
 | Negative age values | Inaccurate statistical results |
 | Inconsistent city capitalization | Incorrect grouping and reporting |
 
+## Data Cleaning Rules
+
+### Rule 1: Exact Duplicate Customer Records
+
+- Observation: Customer ID 101 appears twice, with identical name, age, and city values.
+- Cleaning rule: Keep one occurrence of an exact duplicate record and remove the repeated copy from the cleaned output.
+- Expected result: Customer ID 101 should occur exactly once in the cleaned dataset.
+- Preserve the original file at `data/raw/customers.csv` without modification.
+- Status: Rule defined; implementation and validation are pending.
+
 ## Planned ETL Testing Workflow
 
 1. Extract raw customer data from a CSV file.
@@ -71,7 +81,7 @@ the following issues.
 
 ## Project Status
 
-🚧 In Progress — Project setup and initial data exploration.
+🚧 In Progress — Project setup, initial data exploration, and duplicate-record cleaning rule defined.
 
 ## Data Privacy
 
